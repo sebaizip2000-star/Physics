@@ -117,6 +117,7 @@ function learn(s,T,el){
 // ---- The emergency course
 const eData=id=>(data.emergency||{})[id]||{}, stops=EMERGENCY.filter(x=>x.from.every(([t])=>TOPICS[t])), sub=id=>subs.find(s=>s.id===id);
 function emergency(){
+ if(!stops.length){ app.innerHTML='<div class="band"><div><h1>Emergency course</h1><p>This is still being written.</p></div></div>'; return; }
  const done=stops.filter(x=>eData(x.id).done).length, go=stops.find(x=>!eData(x.id).done)||stops[0];
  app.innerHTML=`<div class="band"><div><h1>Emergency course</h1><p>${stops.length} stops on what most often loses marks, using what examiners say goes wrong. Easier topics are left out, with a quick reminder wherever you need one.</p><p class="next"><a href="#emergency-${go.id}">${done===stops.length?'Go round again':done?'Carry on':'Start'}: ${go.name}</a></p></div></div>
  <div class="wrap"><p class="edone">${done} of ${stops.length} stops done</p><ol class="stops">${stops.map((x,i)=>{const d=eData(x.id);return `<li data-sec="${sub(x.from[0][0]).sec.n}"><a href="#emergency-${x.id}"><span class="num">${d.done?'✓':i+1}</span><span><b>${x.name}</b>${x.why}</span><small>${[d.quiz!=null?`Quick check: ${d.quiz}%`:'',d.done?'Done':''].filter(Boolean).join(' · ')}</small></a></li>`;}).join('')}</ol></div>`;
