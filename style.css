@@ -184,3 +184,6 @@ textarea{width:100%;min-height:84px;padding:10px 12px;border:1.5px solid var(--l
 .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;max-width:none!important;margin:14px 0}.flow span{background:var(--tint);border-radius:8px;padding:7px 13px;font-weight:600}.flow i{font-style:normal;font-weight:800;color:var(--copper);font-size:20px}.dg text.at{font-weight:700;font-size:18px}
 .dg .ld{fill:none}
 .anim canvas{border-color:var(--link);outline-color:var(--copper);text-decoration-color:var(--soft);column-rule-color:var(--tint);caret-color:var(--ctint)}
+
+/* mass number over atomic number, as in carbon-14 */
+.nu{display:inline-flex;flex-direction:column;text-align:right;vertical-align:middle;font-size:.72em;line-height:1.05;margin:0 1px 0 2px}
