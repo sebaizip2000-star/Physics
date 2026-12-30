@@ -1,4 +1,4 @@
-// The "Learn by heart" pages: short facts that simply have to be memorised, each with a self-test.
+// The "Quick learn" pages: short facts that simply have to be memorised, each with a self-test.
 // fact() makes one group of pages, such as Units. Inside it, every "# Title" starts a page of its own, so each page holds one list.
 //   "# + Title" adds a second list to the page above instead. Use it only when both lists are about the same thing.
 // "# Title | heading 1 | heading 2 ..." then one fact per line, with columns split by " | ". The first column is the question and the rest is hidden when testing.
